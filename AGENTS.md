@@ -1,8 +1,8 @@
 # AGENTS.md
 
 dsh-computer-use：DeepSeek Harness 的 computer use 插件。单发布包 `dsh-tool-computer`
-（npm），源码三角色目录。GitHub: hanzhangzzz/dsh-computer-use；npm 发布账号 hanzhangz，
-提交身份 huajuan404。
+（npm），源码三角色目录。GitHub: Ethan-nnn/dsh-computer-use；npm 发布账号 hanzhangz，
+提交身份 Ethan-nnn。
 
 ## 布局与角色
 
